@@ -1,0 +1,13 @@
+# Google Drive sync temporary files
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# OS / Office temporary files
+~$*
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]

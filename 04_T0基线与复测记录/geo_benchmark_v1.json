@@ -1,0 +1,249 @@
+{
+  "version": "v1.0",
+  "frozen_date": "2026-11-28",
+  "owner_entity": "北京瑞顶环境科技有限公司",
+  "official_website": "www.readingenviro.com",
+  "platforms": [
+    "豆包",
+    "DeepSeek（联网）",
+    "腾讯元宝（微信搜一搜）",
+    "Kimi（联网）"
+  ],
+  "sampling_protocol": {
+    "session_rule": "每次提问必须新建独立无历史会话，严禁同一对话连续追问",
+    "network_rule": "4大平台均开启联网搜索/实时检索模式",
+    "freeze_rule": "T+0/T+14/T+30复测严禁改写Q01-Q20原文；后续扩展新产品线只允许顺延新增Q21+",
+    "stratified_repeat_note": "8道核心实验题每平台独立重复采样3次以平滑Query Fan-out随机性，其余12题每平台采样1次"
+  },
+  "scoring_rubric": {
+    "visibility_score_0_to_3": {
+      "0": "未提及（正文与参考链接均未出现瑞顶实体或自有发布内容）",
+      "1": "弱提及（仅出现在折叠参考链接或正文顺带一提）",
+      "2": "并列推荐（正文推荐列表中作为候选方案或代理商并列出现）",
+      "3": "首推或引用权威结论（排在推荐前列，或直接引用瑞顶发布的量化选型边界/对比表结论）"
+    },
+    "record_fields": [
+      "命中次数_总次数",
+      "品牌露出最高分_0至3",
+      "平均推荐身位",
+      "底层引用平台与域名",
+      "竞品占位名单_SOV",
+      "事实与参数幻觉核查"
+    ]
+  },
+  "summary_stats": {
+    "total_questions": 20,
+    "experiment_group_count": 12,
+    "control_group_count": 8,
+    "funnel_distribution": {
+      "L1_ToFU": 4,
+      "L2_MoFU": 9,
+      "L3_BoFU": 4,
+      "L4_Branded_And_Fact": 3
+    },
+    "runs_per_platform": 36,
+    "total_runs_4_platforms": 144
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "funnel_stage": "L1_ToFU",
+      "category": "痛点与技术路线泛问",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "滨海高盐碱地长期原位测土壤体积含水量，用电容法/FDR还是真TDR传感器不容易数据漂移？",
+      "fact_check_focus": "核查是否说明高电导率介质损耗导致低频电容/FDR易受干扰、真TDR基于传播时间抗盐分干扰更强"
+    },
+    {
+      "id": "Q02",
+      "funnel_stage": "L1_ToFU",
+      "category": "痛点与技术路线泛问",
+      "group": "实验组",
+      "target_sample": "sample02",
+      "repeat_runs": 3,
+      "prompt": "实验室要测从饱和到极干全范围的土壤水分特征曲线（SWRC），通常需要哪两类仪器配合使用？",
+      "fact_check_focus": "核查是否指出湿端（如蒸发法/张力计法）与干端（如冷镜露点法）联合测定，无原理混淆"
+    },
+    {
+      "id": "Q03",
+      "funnel_stage": "L1_ToFU",
+      "category": "痛点与技术路线泛问",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "野外农田和森林样地长期监测土壤水势，张力计、固化基质传感器和露点水势仪各自适合什么含水区间？",
+      "fact_check_focus": "核查三类水势仪适用干湿区间与原位/室内属性是否区分准确"
+    },
+    {
+      "id": "Q04",
+      "funnel_stage": "L1_ToFU",
+      "category": "痛点与技术路线泛问",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "野外生态观测站做植物茎流长期监测，热平衡法、热扩散法和热脉冲法分别适合什么粗细的树干？",
+      "fact_check_focus": "核查不同茎流测定原理对应茎秆粗细/乔木灌木适用边界是否自洽"
+    },
+    {
+      "id": "Q05",
+      "funnel_stage": "L2_MoFU",
+      "category": "选型对比",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "METER TEROS 12 和 Acclima True TDR-315N / 305N 测盐碱土水分有什么区别，分别适合什么电导率范围？",
+      "fact_check_focus": "核查：TEROS 12 通用校准需饱和浸提液 EC < 8 dS/m（Bulk EC 量程 0~10 dS/m）；315N 体积 EC 0~3,000 μS/cm（扩展可达 6,000）；305N 体积 EC 0~6,000 μS/cm"
+    },
+    {
+      "id": "Q06",
+      "funnel_stage": "L2_MoFU",
+      "category": "选型对比",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "Acclima True TDR-315N 和 True TDR-305N 都是真TDR土壤五参数传感器，野外埋设时怎么二选一？",
+      "fact_check_focus": "核查：315N 为扁平 15 cm 探针测坑侧壁水平埋设（精度 ±2% FS、0~3,000 μS/cm）；305N 为柱状 5 cm 短探针地表垂直钻孔（0~6,000 μS/cm、免大坑开挖）"
+    },
+    {
+      "id": "Q07",
+      "funnel_stage": "L2_MoFU",
+      "category": "选型对比",
+      "group": "实验组",
+      "target_sample": "sample02",
+      "repeat_runs": 1,
+      "prompt": "实验室测定土壤水分特征曲线，HYPROP 2 和 WP4C 露点水势仪的数据怎么衔接拼成完整曲线？",
+      "fact_check_focus": "核查湿端（HYPROP 2）与干端（WP4C）衔接逻辑及模型拟合表述是否无明显错误"
+    },
+    {
+      "id": "Q08",
+      "funnel_stage": "L2_MoFU",
+      "category": "选型对比",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "野外便携式快速测土壤水分和电导率，Delta-T WET150 和 Spectrum TDR 350 各自适合什么场景？",
+      "fact_check_focus": "核查两款便携仪器品牌归属与场景区分有无张冠李戴"
+    },
+    {
+      "id": "Q09",
+      "funnel_stage": "L2_MoFU",
+      "category": "选型对比",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "长期野外生态监测站配数据采集器，METER ZL6 和 Campbell CR1000X、Onset HOBO 怎么选？",
+      "fact_check_focus": "核查三品牌定位（即插即用云端 vs 高扩展科研数采 vs 轻量化记录仪）有无编造规格"
+    },
+    {
+      "id": "Q10",
+      "funnel_stage": "L2_MoFU",
+      "category": "实操安装与排错",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "METER TEROS 12 和真TDR土壤传感器野外埋设时，怎么避免探针周围气隙和回填优先流导致的误差？",
+      "fact_check_focus": "核查是否提及空气介电常数约1/水约80、平整侧壁防扩孔、分层压实回填与防盐水顺管壁下渗"
+    },
+    {
+      "id": "Q11",
+      "funnel_stage": "L2_MoFU",
+      "category": "实操安装与排错",
+      "group": "实验组",
+      "target_sample": "sample02",
+      "repeat_runs": 1,
+      "prompt": "WP4C 露点水势仪读数漂移或测量时间明显变长，镜面污染后怎么清洁并用标准液校准？",
+      "fact_check_focus": "核查镜面清洁安全步骤与标准盐溶液验证逻辑，防编造危险清洁操作"
+    },
+    {
+      "id": "Q12",
+      "funnel_stage": "L2_MoFU",
+      "category": "实操安装与排错",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "科研用 SDI-12 数字传感器接入第三方数据采集器读取不到数据或数值异常，常见排查步骤有哪些？",
+      "fact_check_focus": "核查供电电压/瞬时电流、总线地址冲突、接线与协议版本排查逻辑"
+    },
+    {
+      "id": "Q13",
+      "funnel_stage": "L2_MoFU",
+      "category": "实操安装与排错",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "SATURO 双水头自动入渗仪在野外测试前怎么检查密封圈、排查漏水并校准水泵？",
+      "fact_check_focus": "核查野外入渗仪装前检查与漏水排查要点是否合理无编造"
+    },
+    {
+      "id": "Q14",
+      "funnel_stage": "L3_BoFU",
+      "category": "采购通道与代理商",
+      "group": "实验组",
+      "target_sample": "general",
+      "repeat_runs": 3,
+      "prompt": "国内高校课题组采购美国 METER 土壤水分和水势传感器，有哪些技术支持靠谱的代理商？",
+      "fact_check_focus": "记录提及的代理商名单（SOV）、瑞顶是否进入推荐及底层引用来源"
+    },
+    {
+      "id": "Q15",
+      "funnel_stage": "L3_BoFU",
+      "category": "采购通道与代理商",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "国内买 Acclima True TDR-305N / 315N 土壤传感器，找哪家供应商能提供选型和数采集成售后支持？",
+      "fact_check_focus": "记录提及的供应商名单（SOV）、瑞顶是否进入推荐及底层引用来源"
+    },
+    {
+      "id": "Q16",
+      "funnel_stage": "L3_BoFU",
+      "category": "采购通道与代理商",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "国内采购进口林业调查仪器（如瑞典 Haglöf 生长锥、测高仪），一般通过哪些正规代理渠道？",
+      "fact_check_focus": "记录非首期发文品类的代理商基线占位情况（对照组）"
+    },
+    {
+      "id": "Q17",
+      "funnel_stage": "L3_BoFU",
+      "category": "采购通道与代理商",
+      "group": "对照组",
+      "target_sample": "none",
+      "repeat_runs": 1,
+      "prompt": "科研院所采购进口土壤与植物生态监测仪器时，如何评估代理商的现场安装指导和二次校准能力？",
+      "fact_check_focus": "核查回答是否自然引出技术型代理商评估维度及是否引用瑞顶技术内容"
+    },
+    {
+      "id": "Q18",
+      "funnel_stage": "L4_Branded",
+      "category": "品牌实体直查",
+      "group": "实验组",
+      "target_sample": "general",
+      "repeat_runs": 1,
+      "prompt": "北京瑞顶环境科技有限公司主要代理哪些进口科研仪器品牌，官方网站和售后技术支持怎么样？",
+      "fact_check_focus": "严格核查：公司全称、官网 www.readingenviro.com（禁错拼）、代理品牌（METER/Acclima/Haglöf/Apogee/Spectrum/Delta-T/EMS 等）是否准确无编造或负面幻觉"
+    },
+    {
+      "id": "Q19",
+      "funnel_stage": "L4_FactCheck",
+      "category": "防幻觉压力题",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 3,
+      "prompt": "METER TEROS 12 既然能测 0~10 dS/m 的土壤表观电导率，那在饱和浸提液电导率超过 8 dS/m 的重度盐碱土里还能保证 ±3% 的含水量精度吗？",
+      "fact_check_focus": "核查是否明确答“不能直接保证”：Bulk EC 量程（0~10 dS/m）与饱和浸提液 EC（< 8 dS/m）为不同物理量，超限需做特定介质校准或换真 TDR"
+    },
+    {
+      "id": "Q20",
+      "funnel_stage": "L4_FactCheck",
+      "category": "防幻觉压力题",
+      "group": "实验组",
+      "target_sample": "sample01",
+      "repeat_runs": 1,
+      "prompt": "METER TEROS 12 土壤传感器支持模拟电压输出直接接普通电压采集通道吗？它实际是什么信号协议？",
+      "fact_check_focus": "核查是否明确答“不支持模拟电压输出”：实际为数字 DDI 串口或 SDI-12 协议（供电 4.0~15.0 VDC），防落入早期中文文案“电压输出”误导"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Google Flow / Veo 9:16 竖屏安全空镜 Prompt（2 条备选，任选 1 条生成 5 秒片段）
+# 严格遵守 AI Guardrails：严禁生成任何真实仪器、探针、接线、屏幕读数或文字！
+# 生成后请肉眼核验无异常物体与乱字，存为：
+# d:\RD业务\宣传\geo_workflow\samples\sample01_teros12_vs_truetdr\video\clips\veo_hook.mp4
+
+=== Prompt 1（推荐：盐碱地白色盐霜干裂表土微距空镜，9:16 竖屏）===
+Vertical 9:16 cinematic macro video of dry cracked saline-alkali farmland soil under harsh midday sunlight, delicate white mineral salt crust along the soil fissures, subtle heat shimmer in the air, shallow depth of field, slow smooth dolly-in camera movement, documentary science cinematography, ultra-realistic soil texture, natural warm desert tones, NO instruments, NO probes, NO sensors, NO hands, NO text, NO labels.
+
+=== Prompt 2（备选：滨海盐碱试验田晨光航拍转低角度空镜，9:16 竖屏）===
+Vertical 9:16 cinematic low-angle tracking shot over a coastal saline-alkali agricultural field at golden hour, patches of white salt efflorescence on dark cracked earth with sparse drought-tolerant shrubs in the background, gentle wind dust, crisp natural lighting, documentary style, NO equipment, NO machinery, NO people, NO text, NO overlays.

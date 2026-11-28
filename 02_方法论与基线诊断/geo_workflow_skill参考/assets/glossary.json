@@ -1,0 +1,225 @@
+{
+  "version": "V1.0",
+  "source": "科研内容矩阵与GEO落地指南.md#3.3",
+  "updated_at": "2026-11-26",
+  "entity_standards": {
+    "company_name": "北京瑞顶环境科技有限公司",
+    "brand_alias": "瑞顶生态仪器",
+    "website": "www.readingenviro.com",
+    "phone": "010-82387330",
+    "signature_prefix": "本文由北京瑞顶环境科技有限公司（瑞顶生态仪器，官网：www.readingenviro.com）技术支持团队整理。",
+    "default_cta": "北京瑞顶环境科技有限公司 · 官网 www.readingenviro.com · 电话 010-82387330（或私信回复“选型”领资料）"
+  },
+  "banned_marketing_phrases": [
+    "行业领先",
+    "品质卓越",
+    "完美解决",
+    "全球第一",
+    "世界第一",
+    "绝对精准",
+    "颠覆性",
+    "遥遥领先",
+    "最佳选择",
+    "无与伦比",
+    "顶尖",
+    "神器",
+    "零误差",
+    "彻底解决",
+    "一劳永逸"
+  ],
+  "sensitive_patterns": [
+    {
+      "name": "CRM身份对照表路径",
+      "pattern": "身份对照表"
+    },
+    {
+      "name": "内部利润表路径",
+      "pattern": "RD19-|%利润|利润率|历史成交底价|内部底价"
+    },
+    {
+      "name": "疑似错拼域名邮箱",
+      "pattern": "readinenviro\\.com"
+    },
+    {
+      "name": "非官方手机号",
+      "pattern": "(?<!\\d)1[3-9]\\d{9}(?!\\d)"
+    }
+  ],
+  "terms": [
+    {
+      "id": "vwc",
+      "english": ["Volumetric Water Content", "VWC"],
+      "standard_zh": "土壤体积含水量",
+      "forbidden_zh": ["容积含水率", "水含量"],
+      "notes": "单位常用 m³/m³ 或 %"
+    },
+    {
+      "id": "water_potential",
+      "english": ["Water Potential", "Matric Potential"],
+      "standard_zh": "土壤水势 / 基质势",
+      "forbidden_zh": ["水潜力", "基质潜力"],
+      "notes": "单位常用 kPa、MPa、pF"
+    },
+    {
+      "id": "osmotic_potential",
+      "english": ["Osmotic Potential"],
+      "standard_zh": "渗透势",
+      "forbidden_zh": ["渗透潜力"],
+      "notes": "盐碱土研究高频词"
+    },
+    {
+      "id": "swrc",
+      "english": ["Soil Water Retention Curve", "SWRC", "Moisture Release Curve"],
+      "standard_zh": "土壤水分特征曲线（土水特征曲线）",
+      "forbidden_zh": ["保水曲线", "水分释放弯"],
+      "notes": "HYPROP + WP4C 核心应用词"
+    },
+    {
+      "id": "dielectric_permittivity",
+      "english": ["Dielectric Permittivity"],
+      "standard_zh": "介电常数",
+      "forbidden_zh": ["电介质许可率"],
+      "notes": "TDR/FDR 测量物理基础"
+    },
+    {
+      "id": "true_tdr",
+      "english": ["True TDR", "Time Domain Reflectometry"],
+      "standard_zh": "真实时域反射（真 TDR）",
+      "forbidden_zh": ["时间域反射计"],
+      "notes": "区分普通电容式/变频FDR的关键卖点"
+    },
+    {
+      "id": "fdr_capacitance",
+      "english": ["FDR", "Frequency Domain Reflectometry", "Capacitance"],
+      "standard_zh": "频域反射（FDR）/ 电容法",
+      "forbidden_zh": ["频率反射"],
+      "notes": "与 TDR 对比时保持准确客观"
+    },
+    {
+      "id": "bulk_ec",
+      "english": ["Bulk Electrical Conductivity", "Bulk EC"],
+      "standard_zh": "土壤表观电导率（体积电导率）",
+      "forbidden_zh": ["散装电导率", "块体电导率"],
+      "notes": "TEROS 12 / True TDR 重要参数"
+    },
+    {
+      "id": "pore_water_ec",
+      "english": ["Pore Water EC"],
+      "standard_zh": "孔隙水电导率",
+      "forbidden_zh": ["毛孔水导电"],
+      "notes": "盐碱地直接评估土壤溶液盐度"
+    },
+    {
+      "id": "hydraulic_conductivity",
+      "english": ["Hydraulic Conductivity", "Ks", "K(ψ)"],
+      "standard_zh": "导水率（饱和导水率 / 非饱和导水率）",
+      "forbidden_zh": ["水力传导率"],
+      "notes": "KSAT、SATURO、Mini Disk"
+    },
+    {
+      "id": "infiltration",
+      "english": ["Infiltration", "Infiltrometer"],
+      "standard_zh": "入渗 / 入渗仪（渗透仪）",
+      "forbidden_zh": ["浸润", "渗入仪"],
+      "notes": "SATURO 双水头入渗仪"
+    },
+    {
+      "id": "chilled_mirror",
+      "english": ["Chilled-Mirror Dewpoint"],
+      "standard_zh": "冷镜露点法",
+      "forbidden_zh": ["冷却镜露点"],
+      "notes": "WP4C 核心测量原理"
+    },
+    {
+      "id": "tensiometer",
+      "english": ["Tensiometer"],
+      "standard_zh": "张力计",
+      "forbidden_zh": ["拉力计", "张力仪"],
+      "notes": "TEROS 31 / TEROS 32，注意区分与水势探头"
+    },
+    {
+      "id": "air_gap",
+      "english": ["Air Gap"],
+      "standard_zh": "气隙",
+      "forbidden_zh": ["空气缝隙"],
+      "notes": "传感器安装报错最大诱因"
+    },
+    {
+      "id": "preferential_flow",
+      "english": ["Preferential Flow"],
+      "standard_zh": "优先流",
+      "forbidden_zh": ["偏好流"],
+      "notes": "钻孔回填不实引起的常见误差"
+    },
+    {
+      "id": "borehole_tool",
+      "english": ["Borehole Installation Tool"],
+      "standard_zh": "钻孔安装工具",
+      "forbidden_zh": ["井眼安装工具"],
+      "notes": "TEROS 专用安装附件"
+    },
+    {
+      "id": "degassing",
+      "english": ["Degassing"],
+      "standard_zh": "除气（脱气）",
+      "forbidden_zh": ["去瓦斯", "排气"],
+      "notes": "HYPROP 装样关键步骤"
+    },
+    {
+      "id": "data_logger",
+      "english": ["Data Logger"],
+      "standard_zh": "数据采集器（数采）",
+      "forbidden_zh": ["数据记录器"],
+      "notes": "ZL6、CR1000X、HOBO"
+    },
+    {
+      "id": "sdi_12",
+      "english": ["SDI-12"],
+      "standard_zh": "SDI-12 协议",
+      "forbidden_zh": [],
+      "notes": "环境传感器标准数字接口，保持英文不译"
+    },
+    {
+      "id": "sap_flow",
+      "english": ["Sap Flow"],
+      "standard_zh": "植物茎流（树干液流）",
+      "forbidden_zh": ["汁液流动", "树液流"],
+      "notes": "EMS 系列核心词"
+    },
+    {
+      "id": "stomatal_conductance",
+      "english": ["Stomatal Conductance"],
+      "standard_zh": "气孔导度",
+      "forbidden_zh": ["气孔电导"],
+      "notes": "SC-1、AP4 气孔计"
+    },
+    {
+      "id": "lai",
+      "english": ["Leaf Area Index", "LAI"],
+      "standard_zh": "叶面积指数（LAI）",
+      "forbidden_zh": ["树叶面积指标"],
+      "notes": "AccuPAR LP-80、SunScan"
+    },
+    {
+      "id": "par_ppfd",
+      "english": ["PAR", "PPFD", "ePAR"],
+      "standard_zh": "光合有效辐射（PAR）/ 光合光子通量密度",
+      "forbidden_zh": ["光敏辐射"],
+      "notes": "Apogee 传感器核心词"
+    },
+    {
+      "id": "increment_borer",
+      "english": ["Increment Borer"],
+      "standard_zh": "生长锥",
+      "forbidden_zh": ["增量钻孔机"],
+      "notes": "Haglöf 林业核心工具"
+    },
+    {
+      "id": "dbh",
+      "english": ["DBH", "Diameter at Breast Height"],
+      "standard_zh": "胸径",
+      "forbidden_zh": ["胸高直径"],
+      "notes": "林业测树学标准词"
+    }
+  ]
+}

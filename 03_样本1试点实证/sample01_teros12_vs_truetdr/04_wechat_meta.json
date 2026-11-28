@@ -1,0 +1,60 @@
+{
+  "sample_id": "sample01_teros12_vs_truetdr",
+  "generated_at": "2026-11-26",
+  "status": "final_ready",
+  "title_candidates": [
+    {
+      "option": 1,
+      "angle": "痛点问句 + 型号直对比（GEO 首推，贴合指南 3.1/4.2）",
+      "title": "高盐碱地测土壤水分数据总漂移？METER TEROS 12（FDR）与 Acclima True TDR-305N/315N 适用边界与选型避坑"
+    },
+    {
+      "option": 2,
+      "angle": "场景门槛 + 成本/精度权衡（适合微信信息流点开）",
+      "title": "盐渍土选 TEROS 12 还是 True TDR-305N/315N？看懂 8 dS/m 饱和浸提液边界与 5 cm/15 cm 探针取舍"
+    },
+    {
+      "option": 3,
+      "angle": "工程排错视角（强调避坑、功耗与安装差异）",
+      "title": "高盐碱土壤水分监测选型避坑：70 MHz FDR 与真 TDR 的抗盐边界、气隙控制与 SDI-12 供电要点"
+    }
+  ],
+  "wechat_digest": "基于原厂手册核定 METER TEROS 12、Acclima True TDR-315N 与 305N 的盐碱适用边界、8 dS/m 门槛口径、供电功耗与埋设避坑要点，供课题组选型对照。",
+  "cover_suggestions": {
+    "primary_cover_2_35_to_1": {
+      "recommended_asset": "TEROS12_img1.jpeg",
+      "secondary_asset_for_composite": "TrueTDR305N_img1.png",
+      "abs_paths": [
+        "D:\\RD业务\\宣传\\assets\\media\\TEROS12_img1.jpeg",
+        "D:\\RD业务\\宣传\\assets\\media\\TrueTDR315N_img1.png",
+        "D:\\RD业务\\宣传\\assets\\media\\TrueTDR305N_img1.png"
+      ],
+      "layout_note": "微信头图（2.35:1）：左右分栏放置 TEROS12_img1.jpeg 与 TrueTDR305N_img1.png / TrueTDR315N_img1.png 原图（保持原图比例、严禁 AI 重绘探针或改变几何结构），中间或上方叠简洁大字《高盐碱地土壤水分选型：TEROS 12 vs True TDR-305N/315N》，左右核心文字留出安全边距以兼容 1:1 次条裁切。"
+    },
+    "secondary_square_1_to_1": {
+      "recommended_asset": "TrueTDR305N_img1.png",
+      "layout_note": "分享卡片/次条 1:1 裁切安全区：确保“高盐碱选型边界”主标题居中，避免贴边被裁。"
+    }
+  },
+  "wechat_search_longtail_keywords": [
+    "高盐碱地土壤水分传感器 FDR 真TDR",
+    "METER TEROS 12 高盐碱 饱和浸提液电导率 8 dS/m",
+    "Acclima True TDR-305N 315N 区别 选型",
+    "True TDR 测量电流 118 mA 休眠电流 SDI-12",
+    "Acclima True TDR 垂直钻孔 水平埋设",
+    "北京瑞顶环境科技有限公司 METER Acclima"
+  ],
+  "entity_and_cta": {
+    "company_name": "北京瑞顶环境科技有限公司",
+    "brand_alias": "瑞顶生态仪器",
+    "website": "www.readingenviro.com",
+    "phone": "010-82387330",
+    "default_cta": "北京瑞顶环境科技有限公司 · 官网 www.readingenviro.com · 电话 010-82387330（或私信回复“选型”领资料）"
+  },
+  "downstream_inheritance": {
+    "master_markdown": "01_geo_master.md",
+    "fact_check_report": "02_fact_check_report.md",
+    "wechat_html": "03_wechat_ready.html",
+    "next_pipeline": "视频号 9:16 短视频流水线 + NotebookLM Pro 对照文档包（已通过人工关卡 1，可直接继承）"
+  }
+}

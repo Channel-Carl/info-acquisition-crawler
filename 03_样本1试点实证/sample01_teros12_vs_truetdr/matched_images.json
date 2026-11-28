@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-11-26 15:24:20",
+  "media_dir": "D:\\RD业务\\宣传\\assets\\media",
+  "total_media_files_scanned": 54,
+  "matched_count": 6,
+  "matched_by_keyword": {
+    "TEROS 12": [
+      {
+        "slot_id": "TEROS12_1",
+        "keyword": "TEROS 12",
+        "filename": "TEROS12_img1.jpeg",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TEROS12_img1.jpeg",
+        "rel_path_from_out_dir": "../../../assets/media/TEROS12_img1.jpeg",
+        "extension": ".jpeg"
+      },
+      {
+        "slot_id": "TEROS12_2",
+        "keyword": "TEROS 12",
+        "filename": "TEROS12_img2.png",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TEROS12_img2.png",
+        "rel_path_from_out_dir": "../../../assets/media/TEROS12_img2.png",
+        "extension": ".png"
+      }
+    ],
+    "True TDR-305N": [
+      {
+        "slot_id": "TrueTDR305N_1",
+        "keyword": "True TDR-305N",
+        "filename": "TrueTDR305N_img1.png",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR305N_img1.png",
+        "rel_path_from_out_dir": "../../../assets/media/TrueTDR305N_img1.png",
+        "extension": ".png"
+      },
+      {
+        "slot_id": "TrueTDR305N_2",
+        "keyword": "True TDR-305N",
+        "filename": "TrueTDR305N_img2.png",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR305N_img2.png",
+        "rel_path_from_out_dir": "../../../assets/media/TrueTDR305N_img2.png",
+        "extension": ".png"
+      }
+    ],
+    "True TDR-315N": [
+      {
+        "slot_id": "TrueTDR315N_1",
+        "keyword": "True TDR-315N",
+        "filename": "TrueTDR315N_img1.png",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR315N_img1.png",
+        "rel_path_from_out_dir": "../../../assets/media/TrueTDR315N_img1.png",
+        "extension": ".png"
+      },
+      {
+        "slot_id": "TrueTDR315N_2",
+        "keyword": "True TDR-315N",
+        "filename": "TrueTDR315N_img2.png",
+        "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR315N_img2.png",
+        "rel_path_from_out_dir": "../../../assets/media/TrueTDR315N_img2.png",
+        "extension": ".png"
+      }
+    ]
+  },
+  "slots": {
+    "TEROS12_1": {
+      "slot_id": "TEROS12_1",
+      "keyword": "TEROS 12",
+      "filename": "TEROS12_img1.jpeg",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TEROS12_img1.jpeg",
+      "rel_path_from_out_dir": "../../../assets/media/TEROS12_img1.jpeg",
+      "extension": ".jpeg"
+    },
+    "TEROS12_2": {
+      "slot_id": "TEROS12_2",
+      "keyword": "TEROS 12",
+      "filename": "TEROS12_img2.png",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TEROS12_img2.png",
+      "rel_path_from_out_dir": "../../../assets/media/TEROS12_img2.png",
+      "extension": ".png"
+    },
+    "TrueTDR305N_1": {
+      "slot_id": "TrueTDR305N_1",
+      "keyword": "True TDR-305N",
+      "filename": "TrueTDR305N_img1.png",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR305N_img1.png",
+      "rel_path_from_out_dir": "../../../assets/media/TrueTDR305N_img1.png",
+      "extension": ".png"
+    },
+    "TrueTDR305N_2": {
+      "slot_id": "TrueTDR305N_2",
+      "keyword": "True TDR-305N",
+      "filename": "TrueTDR305N_img2.png",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR305N_img2.png",
+      "rel_path_from_out_dir": "../../../assets/media/TrueTDR305N_img2.png",
+      "extension": ".png"
+    },
+    "TrueTDR315N_1": {
+      "slot_id": "TrueTDR315N_1",
+      "keyword": "True TDR-315N",
+      "filename": "TrueTDR315N_img1.png",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR315N_img1.png",
+      "rel_path_from_out_dir": "../../../assets/media/TrueTDR315N_img1.png",
+      "extension": ".png"
+    },
+    "TrueTDR315N_2": {
+      "slot_id": "TrueTDR315N_2",
+      "keyword": "True TDR-315N",
+      "filename": "TrueTDR315N_img2.png",
+      "abs_path": "D:\\RD业务\\宣传\\assets\\media\\TrueTDR315N_img2.png",
+      "rel_path_from_out_dir": "../../../assets/media/TrueTDR315N_img2.png",
+      "extension": ".png"
+    }
+  }
+}
