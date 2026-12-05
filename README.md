@@ -13,6 +13,7 @@
 | [02_方法论与基线诊断/](02_方法论与基线诊断/) | **双引擎方法论与基线诊断** | 从 RD **复制**（原件仍在 RD） | [科研内容矩阵与GEO落地指南.md](02_方法论与基线诊断/科研内容矩阵与GEO落地指南.md)（V1.2）、[先抓取再解析_业务决定.md](02_方法论与基线诊断/先抓取再解析_业务决定.md)（公开情报 ELT 架构）、[官网 AI 搜索可见性诊断报告](02_方法论与基线诊断/91E9B68EE583_AI90E7A28FE88180E48EAEE7918AE596AFE6AD8AE58A_2026-10-08.docx)、[AI助力公司发展_三方向深化方案.md](02_方法论与基线诊断/AI助力公司发展_三方向深化方案.md)、[geo_workflow_skill参考/](02_方法论与基线诊断/geo_workflow_skill参考/) |
 | [03_样本1试点实证/](03_样本1试点实证/) | **样本 1 全套脱敏实证包** | 从 `宣传/` **完整复制** | [sample01_teros12_vs_truetdr/](03_样本1试点实证/sample01_teros12_vs_truetdr/)（含母稿、5 分钟核验单、微信 HTML、分镜、配音与完整视频产物）、6 张真机图 [media/](03_样本1试点实证/media/)、3 份传感器文案原件 [source_docs/](03_样本1试点实证/source_docs/) |
 | [04_T0基线与复测记录/](04_T0基线与复测记录/) | **AI 搜索占位实测台账** | 新建与双边同步 | v1.0 冻结 20 题三件套：[geo_benchmark_v1.json](04_T0基线与复测记录/geo_benchmark_v1.json)、[20题GEO基准测试记录表.md](04_T0基线与复测记录/20题GEO基准测试记录表.md)、[T0_基线实测记录表_模板.csv](04_T0基线与复测记录/T0_基线实测记录表_模板.csv)（供团队登记 T+0 / T+14 / T+30 实测数据） |
+| [05_架构图/](05_架构图/) | **可预览的架构图与代码入口** | 从申报材料导出 | [引擎一公开情报](05_架构图/01_引擎一_公开情报ELT.png)、[引擎二防幻觉内容](05_架构图/02_引擎二_防幻觉GEO.png)、[立项前成果闭环](05_架构图/03_立项前成果与商业闭环.png)。可运行代码见 [内容流水线脚本](02_方法论与基线诊断/geo_workflow_skill参考/scripts/) |
 | [memory/](memory/) | **大科创独立长期记忆** | 新建独立 | [INDEX.md](memory/INDEX.md)、[MEMORY_PROTOCOL.md](memory/MEMORY_PROTOCOL.md)、[project-overview.md](memory/project-overview.md)、[CHANGELOG.md](memory/CHANGELOG.md) |
 
 ---
